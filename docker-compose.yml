@@ -7,3 +7,9 @@ services:
     environment:
       MAIL_USERNAME: ${MAIL_USERNAME}
       MAIL_PASSWORD: ${MAIL_PASSWORD}
+    networks:
+      - microservices-net
+
+networks:
+  microservices-net:
+    external: true
