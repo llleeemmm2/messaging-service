@@ -22,6 +22,6 @@ private final JavaMailSender mailSender;
         message.setSubject(topic);
         message.setText(body);
         mailSender.send(message);
-        log.info("Sended message {}", message);
+        log.info("Email sent to {}, topic: {}", address, topic);
     }
 }
